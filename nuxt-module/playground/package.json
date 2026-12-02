@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@mouseless/nuxt-module": "file:..",
-    "nuxt": "4.2.2",
+    "nuxt": "4.6.4",
     "@primeuix/themes": "2.0.2"
   }
 }
